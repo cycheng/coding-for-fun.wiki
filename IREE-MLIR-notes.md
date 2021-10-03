@@ -48,7 +48,7 @@ func @elementwise() {
 }
 ```
 
-Note the index for accessing *arg2*
+**Note** the index for accessing **arg2**
 ```mlir
          // %arg0 and %arg1: affine_map<(d0, d1) -> (d0, d1)>
          // %arg2: affine_map<(d0, d1) -> (d1)>
